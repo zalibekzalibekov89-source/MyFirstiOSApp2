@@ -1,0 +1,23 @@
+name: TendiesStudio
+options:
+  bundleIdPrefix: app.tendiesstudio
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+targets:
+  TendiesStudio:
+    type: application
+    platform: iOS
+    sources:
+      - ios-app
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.tendiesstudio.editor
+        PRODUCT_NAME: Tendies Studio
+        INFOPLIST_KEY_CFBundleDisplayName: Tendies Studio
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
